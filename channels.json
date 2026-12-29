@@ -1,0 +1,490 @@
+{
+  "channels": [
+    {
+      "title": "TV1000 Русское HD",
+      "group": "RU • Кино и премьеры",
+      "tvg_id": "vijuTV1000russkoe.ru",
+      "logo": "https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fdfa2afd4ae97af1.png",
+      "match": [
+        "^tv1000 русское hd$|^viju tv1000 русское\\b"
+      ],
+      "mdm_stream": 1031904,
+      "urls": [
+        "http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031904&extension=m3u8&play_token=paNtGfOiBQ"
+      ]
+    },
+    {
+      "title": "TV1000 Русское Кино",
+      "group": "RU • Кино и премьеры",
+      "tvg_id": "vijuTV1000russkoeKino.ru",
+      "logo": "https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fdfa2afd4ae97af1.png",
+      "match": [
+        "^tv1000 русское кино$|^viju tv1000 русское кино\\b"
+      ],
+      "mdm_stream": 1031905,
+      "urls": [
+        "http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031905&extension=m3u8&play_token=NLeTn4vcwa"
+      ]
+    },
+    {
+      "title": "TV1000 Action HD",
+      "group": "RU • Кино и премьеры",
+      "tvg_id": "vijuTV1000action.ru",
+      "logo": "https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a1e32dd86349f78d.png",
+      "match": [
+        "^tv ?1000 action\\b|^viju tv1000 action\\b"
+      ],
+      "mdm_stream": 1031903,
+      "urls": [
+        "http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031903&extension=m3u8&play_token=yMFGZtQrF2"
+      ]
+    },
+    {
+      "title": "TV1000 Megahit HD",
+      "group": "RU • Кино и премьеры",
+      "tvg_id": "vijuTV1000megahit.ru",
+      "logo": "https://cover.mauve-cdn.net/LIVE/LOGOS/T1_69fe5846813d8903.png",
+      "match": [
+        "^tv ?1000 megahit\\b|^viju tv1000 megahit\\b"
+      ],
+      "mdm_stream": 1031911,
+      "urls": [
+        "http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031911&extension=m3u8&play_token=UEvipFGWYF"
+      ]
+    },
+    {
+      "title": "TV1000 Premium HD",
+      "group": "RU • Кино и премьеры",
+      "tvg_id": "vijuTV1000premium.ru",
+      "logo": "https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2a698d840dc1d6ac.png",
+      "match": [
+        "^tv ?1000 premium\\b|^viju tv1000 premium\\b"
+      ],
+      "mdm_stream": 1031912,
+      "urls": [
+        "http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031912&extension=m3u8&play_token=qQXyn9of9D"
+      ]
+    },
+    {
+      "title": "Kinohit",
+      "group": "RU • Кино и премьеры",
+      "tvg_id": "Kinohit.ru",
+      "logo": "https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d77682e70586d726.png",
+      "match": [
+        "^kinohit\\b|^кинохит\\b"
+      ],
+      "mdm_stream": 1031890,
+      "urls": [
+        "http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031890&extension=m3u8&play_token=0Z1eYIGqYs"
+      ]
+    },
+    {
+      "title": "Kinopremiera HD",
+      "group": "RU • Кино и премьеры",
+      "tvg_id": "Kinopremiera.ru",
+      "logo": "https://cover.mauve-cdn.net/LIVE/LOGOS/T1_60490ae717ea6220.png",
+      "match": [
+        "^kinopremiera\\b|^кинопремьера\\b"
+      ],
+      "mdm_stream": 1031920,
+      "urls": [
+        "http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031920&extension=m3u8&play_token=XR8oGUlRcP"
+      ]
+    },
+    {
+      "title": "Dom Kino",
+      "group": "RU • Кино и премьеры",
+      "tvg_id": "DomKino.ru",
+      "logo": "https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e2586ecfba8072f5.png",
+      "match": [
+        "^dom kino$|^дом кино$"
+      ],
+      "mdm_stream": 1031896,
+      "urls": [
+        "http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031896&extension=m3u8&play_token=QrJh6HJ2m0"
+      ]
+    },
+    {
+      "title": "Dom Kino Premium HD",
+      "group": "RU • Кино и премьеры",
+      "tvg_id": "DomKinoPremium.ru",
+      "logo": "https://cover.mauve-cdn.net/LIVE/LOGOS/T1_796196cb8dd032c7.png",
+      "match": [
+        "^dom kino premium\\b|^дом кино premium\\b"
+      ],
+      "mdm_stream": 1031919,
+      "urls": [
+        "http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031919&extension=m3u8&play_token=O8qVfwbkgS"
+      ]
+    },
+    {
+      "title": "Evro Kino",
+      "group": "RU • Кино и премьеры",
+      "tvg_id": "EvroKino.ru",
+      "logo": "https://cover.mauve-cdn.net/LIVE/LOGOS/T1_dad408baac03b332.png",
+      "match": [
+        "^evro kino\\b|^евро кино\\b"
+      ],
+      "mdm_stream": 1031887,
+      "urls": [
+        "http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031887&extension=m3u8&play_token=bKI4MpmCYS"
+      ]
+    },
+    {
+      "title": "Rodnoe Kino",
+      "group": "RU • Кино и премьеры",
+      "tvg_id": "RodnoeKino.ru",
+      "logo": "https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d4343b501bfca5df.png",
+      "match": [
+        "^rodnoe kino\\b|^родное кино\\b"
+      ],
+      "mdm_stream": 1031918,
+      "urls": [
+        "http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031918&extension=m3u8&play_token=XlgQI1bOqs"
+      ]
+    },
+    {
+      "title": "Nashe Novoe Kino",
+      "group": "RU • Кино и премьеры",
+      "tvg_id": "NasheNovoeKino.ru",
+      "logo": "https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b9c6054b6e57e2a7.png",
+      "match": [
+        "^nashe novoe kino\\b|^наше новое кино\\b"
+      ],
+      "mdm_stream": 1031893,
+      "urls": [
+        "http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031893&extension=m3u8&play_token=ud6MVya4zJ"
+      ]
+    },
+    {
+      "title": "Русский Роман HD",
+      "group": "RU • Кино и премьеры",
+      "tvg_id": "RusskiyRoman.ru",
+      "logo": "https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4538c70b729c6751.png",
+      "match": [
+        "^русский роман\\b|^russkiy roman\\b"
+      ],
+      "mdm_stream": 1031901,
+      "urls": [
+        "http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031901&extension=m3u8&play_token=nUXe49puHS"
+      ]
+    },
+    {
+      "title": "Русский Иллюзион",
+      "group": "RU • Кино и премьеры",
+      "tvg_id": "RusskiyIllyuzion.ru",
+      "logo": "https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8d1b76ad2923def4.png",
+      "match": [
+        "^русский иллюзион\\b|^russkiy illyuzion\\b"
+      ],
+      "mdm_stream": 1031900,
+      "urls": [
+        "http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031900&extension=m3u8&play_token=33dLTs1tJW"
+      ]
+    },
+    {
+      "title": "Русский Экстрим HD",
+      "group": "RU • Кино и премьеры",
+      "tvg_id": "RusskiyEkstrim.ru",
+      "logo": "https://cover.mauve-cdn.net/LIVE/LOGOS/T1_38375f88612ee11b.png",
+      "match": [
+        "^русский экстрим\\b|^russkiy ekstrim\\b"
+      ],
+      "mdm_stream": 1031899,
+      "urls": [
+        "http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031899&extension=m3u8&play_token=Y3TlAoMShP"
+      ]
+    },
+    {
+      "title": "Русский Детектив",
+      "group": "RU • Кино и премьеры",
+      "tvg_id": "RusskiyDetektiv.ru",
+      "logo": "https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e57c5e98f320e024.png",
+      "match": [
+        "^русский детектив\\b|^russkiy detektiv\\b"
+      ],
+      "mdm_stream": 1031898,
+      "urls": [
+        "http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031898&extension=m3u8&play_token=ZrWSAIB3jP"
+      ]
+    },
+    {
+      "title": "Русский Бестселлер",
+      "group": "RU • Кино и премьеры",
+      "tvg_id": "RusskiyBestseller.ru",
+      "logo": "https://cover.mauve-cdn.net/LIVE/LOGOS/T1_723011230187d8e8.png",
+      "match": [
+        "^русский бестселлер\\b|^russkiy bestseller\\b"
+      ],
+      "mdm_stream": 1031897,
+      "urls": [
+        "http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031897&extension=m3u8&play_token=NeEnPJdTXJ"
+      ]
+    },
+    {
+      "title": "Amedia 1 HD",
+      "group": "RU • Сериалы",
+      "tvg_id": "Amedia1.ru",
+      "logo": "https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6d7ef1eb88758ac5.png",
+      "match": [
+        "^amedia 1\\b|^амедиа 1\\b"
+      ],
+      "mdm_stream": 1031869,
+      "urls": [
+        "http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031869&extension=m3u8&play_token=NlAOzXEiLx"
+      ]
+    },
+    {
+      "title": "Amedia 2",
+      "group": "RU • Сериалы",
+      "tvg_id": "Amedia2.ru",
+      "logo": "https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7a4fb51bcb366e78.png",
+      "match": [
+        "^amedia 2\\b|^амедиа 2\\b"
+      ],
+      "mdm_stream": 1031870,
+      "urls": [
+        "http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031870&extension=m3u8&play_token=yOGNRGmvG2"
+      ]
+    },
+    {
+      "title": "Amedia Premium HD",
+      "group": "RU • Сериалы",
+      "tvg_id": "AmediaPremium.ru",
+      "logo": "https://cover.mauve-cdn.net/LIVE/LOGOS/T1_02e170cdc99f1727.png",
+      "match": [
+        "^amedia premium\\b|^амедиа premium\\b"
+      ],
+      "mdm_stream": 1031871,
+      "urls": [
+        "http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031871&extension=m3u8&play_token=vYoms6L5aR"
+      ]
+    },
+    {
+      "title": "Amedia Hit HD",
+      "group": "RU • Сериалы",
+      "tvg_id": "AmediaHit.ru",
+      "logo": "https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ed9728137478c4aa.png",
+      "match": [
+        "^amedia hit\\b|^амедиа hit\\b"
+      ],
+      "mdm_stream": 1031872,
+      "urls": [
+        "http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031872&extension=m3u8&play_token=XSUmM3Ibyv"
+      ]
+    },
+    {
+      "title": "FOX HD",
+      "group": "RU • Сериалы",
+      "tvg_id": "Fox.ru",
+      "logo": "https://cover.mauve-cdn.net/LIVE/LOGOS/T1_151a8395c195716c.png",
+      "match": [
+        "^fox hd$"
+      ],
+      "mdm_stream": 1031907,
+      "urls": [
+        "http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031907&extension=m3u8&play_token=YZU1AJ4YRO"
+      ]
+    },
+    {
+      "title": "FOX Life",
+      "group": "RU • Сериалы",
+      "tvg_id": "FoxLife.ru",
+      "logo": "https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a7c6de9141168659.png",
+      "match": [
+        "^fox life\\b"
+      ],
+      "mdm_stream": 1031908,
+      "urls": [
+        "http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031908&extension=m3u8&play_token=SWD361zF6Z"
+      ]
+    },
+    {
+      "title": "Kinoseriya HD",
+      "group": "RU • Сериалы",
+      "tvg_id": "Kinoseriya.ru",
+      "logo": "https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7ac6c026bd0d9978.png",
+      "match": [
+        "^kinoseriya\\b|^киносерия\\b"
+      ],
+      "mdm_stream": 1031921,
+      "urls": [
+        "http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031921&extension=m3u8&play_token=9ZLhYtx3yf"
+      ]
+    },
+    {
+      "title": "Sarafan",
+      "group": "RU • Сериалы",
+      "tvg_id": "Sarafan.ru",
+      "logo": "https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1567556bf3c219a9.png",
+      "match": [
+        "^sarafan\\b|^сарафан\\b"
+      ],
+      "mdm_stream": 1031949,
+      "urls": [
+        "http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031949&extension=m3u8&play_token=t8X3bi1Jak"
+      ]
+    },
+    {
+      "title": "2x2",
+      "group": "RU • Аниме и мультфильмы",
+      "tvg_id": "2x2.ru",
+      "logo": "https://ngrch.github.io/iptv/logos/2x2.png",
+      "match": [
+        "^2\\s*[xх]\\s*2(?:\\s|$| \\()"
+      ],
+      "urls": [
+        "http://flussonic.mkpnet.ru/tv-17540fb90079a865/video.m3u8",
+        "http://5.188.221.43:8080/play/2x2",
+        "http://185.23.80.23:8080/2x2/index.m3u8"
+      ]
+    },
+    {
+      "title": "Наше Аниме",
+      "group": "RU • Аниме и мультфильмы",
+      "tvg_id": "NasheAnime.ru",
+      "match": [
+        "^наше аниме\\b"
+      ],
+      "urls": [
+        "https://bl.rutube.ru/livestream/ec5267347fa50d03edba227906eba679/index.m3u8?s=DqzZkQAiIYPcqXVVOE2YDQ&e=2091270860&scheme=https",
+        "https://bl.rutube.ru/livestream/ec5267347fa50d03edba227906eba679/index.m3u8?s=xnLCaCP1x_dY6PgDuaR9wg&e=2095679016"
+      ],
+      "logo": "https://ngrch.github.io/iptv/logos/rutube-nashe-anime.png"
+    },
+    {
+      "title": "Ретро Аниме",
+      "group": "RU • Аниме и мультфильмы",
+      "tvg_id": "RetroAnime.ru",
+      "match": [
+        "^ретро аниме\\b"
+      ],
+      "urls": [
+        "https://bl.rutube.ru/livestream/5cc3ad508ccf825b275c2815ba05d2f7/index.m3u8?s=yDFQpHfM6TUJZujmv5mu8g&e=2095679017"
+      ],
+      "logo": "https://ngrch.github.io/iptv/logos/rutube-retro-anime.png"
+    },
+    {
+      "title": "ANTENNA Anime",
+      "group": "RU • Аниме и мультфильмы",
+      "tvg_id": "AntennaAnime.ru",
+      "logo": "https://ngrch.github.io/iptv/logos/antenna-anime.png",
+      "match": [
+        "^antenna anime\\b"
+      ],
+      "urls": [
+        "https://live.antenna-tv.com/anime/index.m3u8"
+      ]
+    },
+    {
+      "title": "КАДР Аниме",
+      "group": "RU • Аниме и мультфильмы",
+      "tvg_id": "KadrAnime.ru",
+      "logo": "https://ngrch.github.io/iptv/logos/antenna-kadr-anime.png",
+      "match": [
+        "^кадр аниме\\b"
+      ],
+      "urls": [
+        "https://live.antenna-tv.com/kadr-anime/index.m3u8"
+      ]
+    },
+    {
+      "title": "Nickelodeon",
+      "group": "RU • Аниме и мультфильмы",
+      "tvg_id": "Nickelodeon.ru",
+      "logo": "https://cover.mauve-cdn.net/LIVE/LOGOS/T1_bc46218afd5e3afb.png",
+      "match": [
+        "^nickelodeon\\b|^никелодеон\\b"
+      ],
+      "mdm_stream": 1031916,
+      "urls": [
+        "http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031916&extension=m3u8&play_token=39QyX1bjtK"
+      ]
+    },
+    {
+      "title": "Мульт",
+      "group": "RU • Аниме и мультфильмы",
+      "tvg_id": "Moolt.ru",
+      "logo": "https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ab4c9d3762f4bc34.png",
+      "match": [
+        "^мульт$|^mult$|^moolt$"
+      ],
+      "mdm_stream": 1031891,
+      "urls": [
+        "http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031891&extension=m3u8&play_token=hxSgWAdlxW"
+      ]
+    },
+    {
+      "title": "Viasat Kino",
+      "group": "UA • Кино на русском",
+      "tvg_id": "ViasatKino.ua",
+      "logo": "",
+      "match": [
+        "^viasat kino$|^viasat kino ua$|^tv1000 east$"
+      ],
+      "urls": [
+        "http://138.201.201.47/playlist.php?id=viasat_kino"
+      ],
+      "opts": {
+        "http://138.201.201.47/playlist.php?id=viasat_kino": [
+          "http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+        ]
+      },
+      "viasat_id": "viasat_kino"
+    },
+    {
+      "title": "Viasat Kino Action",
+      "group": "UA • Кино на русском",
+      "tvg_id": "ViasatKinoAction.ua",
+      "logo": "",
+      "match": [
+        "^viasat kino action$|^tv1000 action east$"
+      ],
+      "urls": [
+        "http://138.201.201.47/playlist.php?id=viasat_action"
+      ],
+      "opts": {
+        "http://138.201.201.47/playlist.php?id=viasat_action": [
+          "http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+        ]
+      },
+      "viasat_id": "viasat_action"
+    },
+    {
+      "title": "Viasat Kino Comedy",
+      "group": "UA • Кино на русском",
+      "tvg_id": "ViasatKinoComedy.ua",
+      "logo": "",
+      "match": [
+        "^viasat kino comedy$|^vip comedy east$"
+      ],
+      "urls": [
+        "http://138.201.201.47/playlist.php?id=viasat_comedy"
+      ],
+      "opts": {
+        "http://138.201.201.47/playlist.php?id=viasat_comedy": [
+          "http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+        ]
+      },
+      "viasat_id": "viasat_comedy"
+    },
+    {
+      "title": "Viasat Kino World",
+      "group": "UA • Кино на русском",
+      "tvg_id": "ViasatKinoWorld.ua",
+      "logo": "",
+      "match": [
+        "^viasat kino world$|^tv1000 world kino$"
+      ],
+      "urls": [
+        "http://138.201.201.47/playlist.php?id=viasat_world"
+      ],
+      "opts": {
+        "http://138.201.201.47/playlist.php?id=viasat_world": [
+          "http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+        ]
+      },
+      "viasat_id": "viasat_world"
+    }
+  ]
+}
