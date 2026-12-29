@@ -2,103 +2,103 @@
 #EXTINF:-1 tvg-id="vijuTV1000russkoe.ru" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fdfa2afd4ae97af1.png" group-title="RU • Кино и премьеры",TV1000 Русское HD
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:input-repeat=65535
-http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031904&extension=m3u8&play_token=GvhSohGEBf
+http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031904&extension=m3u8&play_token=F7CA18TBoV
 #EXTINF:-1 tvg-id="vijuTV1000russkoeKino.ru" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fdfa2afd4ae97af1.png" group-title="RU • Кино и премьеры",TV1000 Русское Кино
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:input-repeat=65535
-http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031905&extension=m3u8&play_token=pu4QwEkcek
+http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031905&extension=m3u8&play_token=iQkZw9Hwbh
 #EXTINF:-1 tvg-id="vijuTV1000action.ru" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a1e32dd86349f78d.png" group-title="RU • Кино и премьеры",TV1000 Action HD
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:input-repeat=65535
-http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031903&extension=m3u8&play_token=10kPiyxOHt
+http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031903&extension=m3u8&play_token=0hLZ2A3HyF
 #EXTINF:-1 tvg-id="vijuTV1000megahit.ru" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_69fe5846813d8903.png" group-title="RU • Кино и премьеры",TV1000 Megahit HD
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:input-repeat=65535
-http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031911&extension=m3u8&play_token=UEvipFGWYF
+http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031911&extension=m3u8&play_token=SVOFsgOf9F
 #EXTINF:-1 tvg-id="vijuTV1000premium.ru" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2a698d840dc1d6ac.png" group-title="RU • Кино и премьеры",TV1000 Premium HD
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:input-repeat=65535
-http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031912&extension=m3u8&play_token=VeS2GniuuX
+http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031912&extension=m3u8&play_token=WEgyGPLShS
 #EXTINF:-1 tvg-id="Kinohit.ru" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d77682e70586d726.png" group-title="RU • Кино и премьеры",Kinohit
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:input-repeat=65535
-http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031890&extension=m3u8&play_token=nX46ZTPaPN
+http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031890&extension=m3u8&play_token=DOyIuQEDRk
 #EXTINF:-1 tvg-id="Kinopremiera.ru" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_60490ae717ea6220.png" group-title="RU • Кино и премьеры",Kinopremiera HD
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:input-repeat=65535
-http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031920&extension=m3u8&play_token=dYuhXklMYq
+http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031920&extension=m3u8&play_token=CUShuntdWL
 #EXTINF:-1 tvg-id="DomKino.ru" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e2586ecfba8072f5.png" group-title="RU • Кино и премьеры",Dom Kino
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:input-repeat=65535
-http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031896&extension=m3u8&play_token=ICNPrcA0FZ
+http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031896&extension=m3u8&play_token=RHx6qw5FWf
 #EXTINF:-1 tvg-id="DomKinoPremium.ru" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_796196cb8dd032c7.png" group-title="RU • Кино и премьеры",Dom Kino Premium HD
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:input-repeat=65535
-http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031919&extension=m3u8&play_token=UNmOEQv0Uw
+http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031919&extension=m3u8&play_token=QltAJ1HxFT
 #EXTINF:-1 tvg-id="EvroKino.ru" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_dad408baac03b332.png" group-title="RU • Кино и премьеры",Evro Kino
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:input-repeat=65535
-http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031887&extension=m3u8&play_token=Y6yBMgOMpQ
+http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031887&extension=m3u8&play_token=3qGveN4Pif
 #EXTINF:-1 tvg-id="RodnoeKino.ru" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d4343b501bfca5df.png" group-title="RU • Кино и премьеры",Rodnoe Kino
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:input-repeat=65535
-http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031918&extension=m3u8&play_token=vGW5hzunDG
+http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031918&extension=m3u8&play_token=W3NTrb55oS
 #EXTINF:-1 tvg-id="NasheNovoeKino.ru" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b9c6054b6e57e2a7.png" group-title="RU • Кино и премьеры",Nashe Novoe Kino
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:input-repeat=65535
-http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031893&extension=m3u8&play_token=ynabgUrMcv
+http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031893&extension=m3u8&play_token=Ct8Hg5wUkm
 #EXTINF:-1 tvg-id="RusskiyRoman.ru" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4538c70b729c6751.png" group-title="RU • Кино и премьеры",Русский Роман HD
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:input-repeat=65535
-http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031901&extension=m3u8&play_token=22kgBOcfX8
+http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031901&extension=m3u8&play_token=QrOANcJDAS
 #EXTINF:-1 tvg-id="RusskiyIllyuzion.ru" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8d1b76ad2923def4.png" group-title="RU • Кино и премьеры",Русский Иллюзион
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:input-repeat=65535
-http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031900&extension=m3u8&play_token=yccJ3r7pQF
+http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031900&extension=m3u8&play_token=KcPdyJDQV8
 #EXTINF:-1 tvg-id="RusskiyEkstrim.ru" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_38375f88612ee11b.png" group-title="RU • Кино и премьеры",Русский Экстрим HD
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:input-repeat=65535
-http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031899&extension=m3u8&play_token=HRtyDl81ik
+http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031899&extension=m3u8&play_token=F9sebu9ZWQ
 #EXTINF:-1 tvg-id="RusskiyDetektiv.ru" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e57c5e98f320e024.png" group-title="RU • Кино и премьеры",Русский Детектив
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:input-repeat=65535
-http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031898&extension=m3u8&play_token=iz4YfJjSTu
+http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031898&extension=m3u8&play_token=Yv2qrAGSgF
 #EXTINF:-1 tvg-id="RusskiyBestseller.ru" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_723011230187d8e8.png" group-title="RU • Кино и премьеры",Русский Бестселлер
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:input-repeat=65535
-http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031897&extension=m3u8&play_token=c1xc50JW9K
+http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031897&extension=m3u8&play_token=zDKCty6xWK
 #EXTINF:-1 tvg-id="Amedia1.ru" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6d7ef1eb88758ac5.png" group-title="RU • Сериалы",Amedia 1 HD
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:input-repeat=65535
-http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031869&extension=m3u8&play_token=tKB1MaH6d1
+http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031869&extension=m3u8&play_token=0GVSOrJfNw
 #EXTINF:-1 tvg-id="Amedia2.ru" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7a4fb51bcb366e78.png" group-title="RU • Сериалы",Amedia 2
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:input-repeat=65535
-http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031870&extension=m3u8&play_token=Q7gEEky0q4
+http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031870&extension=m3u8&play_token=vlLPdfaTux
 #EXTINF:-1 tvg-id="AmediaPremium.ru" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_02e170cdc99f1727.png" group-title="RU • Сериалы",Amedia Premium HD
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:input-repeat=65535
-http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031871&extension=m3u8&play_token=qPQEJMKykb
+http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031871&extension=m3u8&play_token=rkElBZuf3S
 #EXTINF:-1 tvg-id="AmediaHit.ru" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ed9728137478c4aa.png" group-title="RU • Сериалы",Amedia Hit HD
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:input-repeat=65535
-http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031872&extension=m3u8&play_token=iZp03kFxfg
+http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031872&extension=m3u8&play_token=A6ftFCpPrH
 #EXTINF:-1 tvg-id="Fox.ru" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_151a8395c195716c.png" group-title="RU • Сериалы",FOX HD
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:input-repeat=65535
-http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031907&extension=m3u8&play_token=9sffxtVQos
+http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031907&extension=m3u8&play_token=1FjcgRUvKF
 #EXTINF:-1 tvg-id="FoxLife.ru" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a7c6de9141168659.png" group-title="RU • Сериалы",FOX Life
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:input-repeat=65535
-http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031908&extension=m3u8&play_token=4zopFBQu5o
+http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031908&extension=m3u8&play_token=zl5bV4PXQM
 #EXTINF:-1 tvg-id="Kinoseriya.ru" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7ac6c026bd0d9978.png" group-title="RU • Сериалы",Kinoseriya HD
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:input-repeat=65535
-http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031921&extension=m3u8&play_token=ZTZqunPstL
+http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031921&extension=m3u8&play_token=jOyB23tVRL
 #EXTINF:-1 tvg-id="Sarafan.ru" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1567556bf3c219a9.png" group-title="RU • Сериалы",Sarafan
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:input-repeat=65535
-http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031949&extension=m3u8&play_token=ptLvpx73Ym
+http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031949&extension=m3u8&play_token=1MdGEsxe3i
 #EXTINF:-1 tvg-id="2x2.ru" tvg-logo="https://ngrch.github.io/iptv/logos/2x2.png" group-title="RU • Аниме и мультфильмы",2x2
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:input-repeat=65535
@@ -119,31 +119,27 @@ https://live.antenna-tv.com/anime/index.m3u8
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:input-repeat=65535
 https://live.antenna-tv.com/kadr-anime/index.m3u8
-#EXTINF:-1 tvg-id="Nickelodeon.ru" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_bc46218afd5e3afb.png" group-title="RU • Аниме и мультфильмы",Nickelodeon
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:input-repeat=65535
-http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031916&extension=m3u8&play_token=HwiG0GmrXo
 #EXTINF:-1 tvg-id="Moolt.ru" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ab4c9d3762f4bc34.png" group-title="RU • Аниме и мультфильмы",Мульт
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:input-repeat=65535
-http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031891&extension=m3u8&play_token=SrhFM15sTm
+http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031891&extension=m3u8&play_token=MLmd3NRutd
 #EXTINF:-1 tvg-id="ViasatKino.ua" group-title="UA • Кино на русском",Viasat Kino
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:input-repeat=65535
-https://uk.ukrainske.tv/viasat_kino/index.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoid2ViIiwidWlkIjoxMDIwNTU1LCJzdWJzY3JpcHRpb24iOlsiRlJFRSIsIk1BWCIsIlZPRCJdLCJpYXQiOjE3OTg1MDY5NjksImV4cCI6MTc5ODU5MzM2OSwiZGV2aWNlIjp7ImlkIjoiZTYyNzQ5NTctZjgwMi00NmIyLWE2YjUtN2QxNmM4NmViMDcxIn0sInRva2VuX3V1aWQiOiI2YjMzMDlkOTdjNzQzIn0.CxJykHp1nndQqo12V_zxfpTTamBjeiO-TMCejOGkLNU
+https://uk.ukrainske.tv/viasat_kino/index.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoid2ViIiwidWlkIjoxMDIwNTU1LCJzdWJzY3JpcHRpb24iOlsiRlJFRSIsIk1BWCIsIlZPRCJdLCJpYXQiOjE3OTg1Njc4MTMsImV4cCI6MTc5ODY1NDIxMywiZGV2aWNlIjp7ImlkIjoiZTYyNzQ5NTctZjgwMi00NmIyLWE2YjUtN2QxNmM4NmViMDcxIn0sInRva2VuX3V1aWQiOiI2YjMzZjc4NWQ3NTA2In0.24U_1V0dCV4daVlCoHz7nOv2ETRTTKlY63VKlVZsfzE
 #EXTINF:-1 tvg-id="ViasatKinoAction.ua" group-title="UA • Кино на русском",Viasat Kino Action
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:input-repeat=65535
-https://uk.ukrainske.tv/viasat_action/index.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoid2ViIiwidWlkIjoxMDIwNTU1LCJzdWJzY3JpcHRpb24iOlsiRlJFRSIsIk1BWCIsIlZPRCJdLCJpYXQiOjE3OTg1MDY5NjksImV4cCI6MTc5ODU5MzM2OSwiZGV2aWNlIjp7ImlkIjoiZTYyNzQ5NTctZjgwMi00NmIyLWE2YjUtN2QxNmM4NmViMDcxIn0sInRva2VuX3V1aWQiOiI2YjMzMDlkOTdjNzQzIn0.CxJykHp1nndQqo12V_zxfpTTamBjeiO-TMCejOGkLNU
+https://uk.ukrainske.tv/viasat_action/index.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoid2ViIiwidWlkIjoxMDIwNTU1LCJzdWJzY3JpcHRpb24iOlsiRlJFRSIsIk1BWCIsIlZPRCJdLCJpYXQiOjE3OTg1Njc4MTMsImV4cCI6MTc5ODY1NDIxMywiZGV2aWNlIjp7ImlkIjoiZTYyNzQ5NTctZjgwMi00NmIyLWE2YjUtN2QxNmM4NmViMDcxIn0sInRva2VuX3V1aWQiOiI2YjMzZjc4NWQ3NTA2In0.24U_1V0dCV4daVlCoHz7nOv2ETRTTKlY63VKlVZsfzE
 #EXTINF:-1 tvg-id="ViasatKinoComedy.ua" group-title="UA • Кино на русском",Viasat Kino Comedy
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:input-repeat=65535
-https://uk.ukrainske.tv/viasat_comedy/index.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoid2ViIiwidWlkIjoxMDIwNTU1LCJzdWJzY3JpcHRpb24iOlsiRlJFRSIsIk1BWCIsIlZPRCJdLCJpYXQiOjE3OTg1MDY5NjksImV4cCI6MTc5ODU5MzM2OSwiZGV2aWNlIjp7ImlkIjoiZTYyNzQ5NTctZjgwMi00NmIyLWE2YjUtN2QxNmM4NmViMDcxIn0sInRva2VuX3V1aWQiOiI2YjMzMDlkOTdjNzQzIn0.CxJykHp1nndQqo12V_zxfpTTamBjeiO-TMCejOGkLNU
+https://uk.ukrainske.tv/viasat_comedy/index.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoid2ViIiwidWlkIjoxMDIwNTU1LCJzdWJzY3JpcHRpb24iOlsiRlJFRSIsIk1BWCIsIlZPRCJdLCJpYXQiOjE3OTg1Njc4MTMsImV4cCI6MTc5ODY1NDIxMywiZGV2aWNlIjp7ImlkIjoiZTYyNzQ5NTctZjgwMi00NmIyLWE2YjUtN2QxNmM4NmViMDcxIn0sInRva2VuX3V1aWQiOiI2YjMzZjc4NWQ3NTA2In0.24U_1V0dCV4daVlCoHz7nOv2ETRTTKlY63VKlVZsfzE
 #EXTINF:-1 tvg-id="ViasatKinoWorld.ua" group-title="UA • Кино на русском",Viasat Kino World
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:input-repeat=65535
-https://uk.ukrainske.tv/viasat_world/index.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoid2ViIiwidWlkIjoxMDIwNTU1LCJzdWJzY3JpcHRpb24iOlsiRlJFRSIsIk1BWCIsIlZPRCJdLCJpYXQiOjE3OTg1MDY5NjksImV4cCI6MTc5ODU5MzM2OSwiZGV2aWNlIjp7ImlkIjoiZTYyNzQ5NTctZjgwMi00NmIyLWE2YjUtN2QxNmM4NmViMDcxIn0sInRva2VuX3V1aWQiOiI2YjMzMDlkOTdjNzQzIn0.CxJykHp1nndQqo12V_zxfpTTamBjeiO-TMCejOGkLNU
+https://uk.ukrainske.tv/viasat_world/index.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoid2ViIiwidWlkIjoxMDIwNTU1LCJzdWJzY3JpcHRpb24iOlsiRlJFRSIsIk1BWCIsIlZPRCJdLCJpYXQiOjE3OTg1Njc4MTMsImV4cCI6MTc5ODY1NDIxMywiZGV2aWNlIjp7ImlkIjoiZTYyNzQ5NTctZjgwMi00NmIyLWE2YjUtN2QxNmM4NmViMDcxIn0sInRva2VuX3V1aWQiOiI2YjMzZjc4NWQ3NTA2In0.24U_1V0dCV4daVlCoHz7nOv2ETRTTKlY63VKlVZsfzE
